@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -92,21 +91,6 @@
     .float-card b{display:block;font:700 .8rem Manrope;color:#f7f9fc}
     .float-card small{color:var(--muted);font-size:.7rem}
     .fc-one{left:0;top:90px}.fc-two{right:-5px;bottom:75px}
-    .float-word{
-      position:absolute;z-index:4;padding:9px 13px;border-radius:999px;
-      border:1px solid rgba(232,189,112,.32);background:rgba(8,24,40,.78);
-      color:#f4d79f;font:800 .65rem Manrope,sans-serif;letter-spacing:.13em;
-      text-transform:uppercase;white-space:nowrap;backdrop-filter:blur(12px);
-      box-shadow:0 10px 28px rgba(0,0,0,.22);pointer-events:none;
-      animation:floatDrift 6s ease-in-out infinite;
-    }
-    .fw-one{right:18px;top:62px;animation-delay:-1s}
-    .fw-two{left:10px;bottom:25px;color:#91e4d7;border-color:rgba(105,216,199,.30);animation-delay:-3s}
-    .fw-three{right:8px;bottom:185px;font-size:.58rem;animation-delay:-4.5s}
-    @keyframes floatDrift{
-      0%,100%{transform:translate3d(0,0,0) rotate(-2deg);opacity:.86}
-      50%{transform:translate3d(0,-11px,0) rotate(1deg);opacity:1}
-    }
     .mini-icon{display:inline-grid;place-items:center;width:28px;height:28px;border-radius:9px;background:rgba(105,216,199,.12);color:var(--teal);margin-right:8px}
     .trustbar{border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:rgba(255,255,255,.018)}
     .trustgrid{display:grid;grid-template-columns:repeat(4,1fr)}
@@ -165,39 +149,152 @@
     .footer{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}
     .footer strong{color:var(--ink);letter-spacing:.07em}
     .mobilebar{display:none}
+
     @media(max-width:900px){
-      .hero-grid{grid-template-columns:1fr;gap:25px}.hero{padding:70px 0 55px}.visual{min-height:470px}
-      .statement-grid,.audience-grid{grid-template-columns:1fr;gap:28px}.method{grid-template-columns:1fr 1fr}
+      .hero-grid{grid-template-columns:1fr;gap:25px}
+      .hero{padding:70px 0 55px}
+      .visual{min-height:470px}
+      .statement-grid,.audience-grid{grid-template-columns:1fr;gap:28px}
+      .method{grid-template-columns:1fr 1fr}
     }
+
     @media(max-width:650px){
-      .wrap{width:min(var(--max),calc(100% - 30px))}.nav{height:68px}.navlinks{display:none}.nav>.btn{padding:11px 16px;font-size:.82rem}
-      .hero{padding:55px 0 38px}h1{font-size:clamp(2.8rem,13vw,4.1rem)}.hero-copy{font-size:1rem}
-      .actions{display:grid}.actions .btn{width:100%}.reassure{font-size:.76rem}
+      .wrap{width:min(var(--max),calc(100% - 30px))}
+      .nav{height:68px}
+      .navlinks{display:none}
+      .nav>.btn{padding:11px 16px;font-size:.82rem}
+      .hero{padding:55px 0 38px}
+      h1{font-size:clamp(2.8rem,13vw,4.1rem)}
+      .hero-copy{font-size:1rem}
+      .actions{display:grid}
+      .actions .btn{width:100%}
+      .reassure{font-size:.76rem}
       .visual{min-height:420px;transform:scale(.88);margin:-10px -15px}
-      .book{width:270px;height:375px}.book-title{font-size:2.2rem;margin-top:54px}.orbit{width:350px;height:350px}
-      .fc-one{left:-4px;top:58px}.fc-two{right:-4px;bottom:45px}
-      .float-word{font-size:.55rem;padding:8px 10px}
-      .fw-one{right:0;top:38px}.fw-two{left:0;bottom:12px}.fw-three{right:0;bottom:155px}
-      section{padding:68px 0}.trustgrid{grid-template-columns:1fr 1fr}.trustitem:nth-child(2){border-right:0}.trustitem:nth-child(-n+2){border-bottom:1px solid var(--line)}
-      .three,.chapters{grid-template-columns:1fr}.statement{padding:27px 22px}.bullets{grid-template-columns:1fr}
-      .method{grid-template-columns:1fr 1fr}.audience-cards{grid-template-columns:1fr 1fr}
-      .final-cta{padding:55px 21px}.mobilebar{display:block;position:fixed;z-index:60;left:12px;right:12px;bottom:12px;padding:8px;border:1px solid var(--line);border-radius:18px;background:rgba(7,17,31,.92);backdrop-filter:blur(16px);box-shadow:0 12px 35px rgba(0,0,0,.4)}
-      .mobilebar .btn{width:100%;padding:13px}.footer{align-items:flex-start}body{padding-bottom:82px}
+      .book{width:270px;height:375px}
+      .book-title{font-size:2.2rem;margin-top:54px}
+      .orbit{width:350px;height:350px}
+      .fc-one{left:-4px;top:58px}
+      .fc-two{right:-4px;bottom:45px}
+      section{padding:68px 0}
+      .trustgrid{grid-template-columns:1fr 1fr}
+      .trustitem:nth-child(2){border-right:0}
+      .trustitem:nth-child(-n+2){border-bottom:1px solid var(--line)}
+      .three,.chapters{grid-template-columns:1fr}
+      .statement{padding:27px 22px}
+      .bullets{grid-template-columns:1fr}
+      .method{grid-template-columns:1fr 1fr}
+      .audience-cards{grid-template-columns:1fr 1fr}
+      .final-cta{padding:55px 21px}
+      .mobilebar{display:block;position:fixed;z-index:60;left:12px;right:12px;bottom:12px;padding:8px;border:1px solid var(--line);border-radius:18px;background:rgba(7,17,31,.92);backdrop-filter:blur(16px);box-shadow:0 12px 35px rgba(0,0,0,.4)}
+      .mobilebar .btn{width:100%;padding:13px}
+      .footer{align-items:flex-start}
+      body{padding-bottom:82px}
     }
+
     @media(prefers-reduced-motion:reduce){
       html{scroll-behavior:auto}
       *,*:before,*:after{transition:none!important;animation:none!important}
     }
+
+    /* Mobile-first refinements */
+    @media (max-width: 900px) {
+      .wrap { width: min(var(--max), calc(100% - 36px)); }
+      .hero-grid { grid-template-columns: 1fr; gap: 12px; }
+      .hero-grid > div:first-child { max-width: 720px; margin-inline: auto; }
+      .visual { width: 100%; min-height: 440px; margin: 0 auto; }
+      .statement-grid, .audience-grid { grid-template-columns: 1fr; }
+      .statement-grid { gap: 28px; }
+      .audience-grid { gap: 24px; }
+    }
+
+    @media (max-width: 650px) {
+      html { scroll-padding-top: 76px; }
+      body { overflow-x: hidden; padding-bottom: 84px; }
+      .wrap { width: calc(100% - 32px); }
+      .nav { height: 66px; gap: 10px; }
+      .brand { font-size: .72rem; letter-spacing: .055em; }
+      .brand small { font-size: .55rem; }
+      .nav > .btn { padding: 10px 14px; font-size: .78rem; white-space: nowrap; }
+      .hero { padding: 48px 0 30px; }
+      .hero-grid { gap: 0; }
+      h1 { font-size: clamp(2.55rem, 11.5vw, 3.65rem); line-height: 1.02; letter-spacing: -.06em; margin: 17px 0 18px; }
+      .eyebrow { font-size: .64rem; letter-spacing: .14em; }
+      .hero-copy { font-size: .97rem; line-height: 1.72; margin-bottom: 23px; }
+      .actions { display: grid; grid-template-columns: 1fr; gap: 11px; }
+      .actions .btn { width: 100%; min-height: 50px; }
+      .reassure { display: grid; gap: 8px; margin-top: 17px; font-size: .76rem; }
+      .visual { min-height: 360px; height: 360px; margin: 8px auto 0; transform: none; overflow: hidden; }
+      .orbit { width: min(78vw, 320px); height: min(78vw, 320px); }
+      .book-wrap { transform: none; }
+      .book { width: min(66vw, 245px); height: auto; aspect-ratio: .72; padding: 25px 22px; transform: rotateY(-8deg) rotateX(2deg); }
+      .book:before { left: 12px; }
+      .book:after { width: 180px; height: 180px; right: -95px; bottom: -75px; }
+      .book-top { font-size: .52rem; letter-spacing: .13em; }
+      .book-title { font-size: clamp(1.85rem, 8vw, 2.2rem); margin: 48px 0 12px; }
+      .book-line { margin: 18px 0; }
+      .book-desc { font-size: .66rem; max-width: 190px; }
+      .book-author { left: 22px; bottom: 20px; font-size: .53rem; }
+      .float-card { padding: 10px 11px; border-radius: 12px; max-width: 155px; }
+      .float-card b { font-size: .68rem; }
+      .float-card small { font-size: .61rem; }
+      .mini-icon { width: 23px; height: 23px; margin-right: 5px; }
+      .fc-one { left: 0; top: 28px; }
+      .fc-two { right: 0; bottom: 24px; }
+      .trustgrid { grid-template-columns: 1fr 1fr; }
+      .trustitem { padding: 16px 8px; font-size: .72rem; line-height: 1.45; }
+      .trustitem strong { font-size: .86rem; }
+      .trustitem:nth-child(2) { border-right: 0; }
+      .trustitem:nth-child(-n+2) { border-bottom: 1px solid var(--line); }
+      section { padding: 58px 0; }
+      .section-head { margin-bottom: 30px; }
+      .section-head h2 { font-size: clamp(1.85rem, 8.5vw, 2.55rem); line-height: 1.12; margin: 13px 0; }
+      .section-head p { font-size: .91rem; line-height: 1.7; }
+      .three, .chapters, .method, .audience-cards { grid-template-columns: 1fr; }
+      .feature { min-height: 0; padding: 23px; }
+      .feature h3 { margin: 13px 0 7px; }
+      .statement { padding: 25px 20px; }
+      .statement h2, .audience-copy h2 { font-size: clamp(1.8rem, 8vw, 2.4rem); }
+      .bullets { grid-template-columns: 1fr; gap: 12px; }
+      .chapter { padding: 13px 14px; }
+      .chapter span { font-size: .85rem; line-height: 1.45; }
+      .method-card { padding: 20px; }
+      .audience-card { padding: 19px; }
+      .final-cta { padding: 43px 19px; border-radius: 22px; }
+      .final-cta h2 { font-size: clamp(2rem, 9vw, 2.7rem); }
+      .final-cta p { font-size: .91rem; line-height: 1.7; }
+      .final-cta .btn { width: 100%; min-height: 52px; }
+      .faq details { padding: 17px 0; }
+      .faq summary { font-size: .91rem; line-height: 1.5; }
+      .faq details p { font-size: .87rem; line-height: 1.7; margin-right: 10px; }
+      .footer { display: grid; gap: 14px; }
+      .mobilebar { left: 10px; right: 10px; bottom: 10px; padding: 7px; }
+      .mobilebar .btn { min-height: 48px; padding: 12px; }
+    }
+
+    @media (max-width: 380px) {
+      .wrap { width: calc(100% - 26px); }
+      .brand { font-size: .65rem; }
+      .nav > .btn { padding: 9px 11px; font-size: .72rem; }
+      h1 { font-size: 2.45rem; }
+      .visual { height: 330px; min-height: 330px; }
+      .float-card { max-width: 138px; }
+      .fc-one { top: 20px; }
+      .fc-two { bottom: 18px; }
+    }
   </style>
 </head>
+
 <body>
   <header class="top">
     <div class="wrap nav">
       <a class="brand" href="#" aria-label="AI Income Blueprint home">AI <span>INCOME</span> BLUEPRINT<small>BY JESSE ISA</small></a>
       <nav class="navlinks" aria-label="Main navigation">
-        <a href="#opportunity">The opportunity</a><a href="#inside">Inside the book</a><a href="#method">The method</a><a href="#faq">FAQs</a>
+        <a href="#opportunity">The opportunity</a>
+        <a href="#inside">Inside the book</a>
+        <a href="#method">The method</a>
+        <a href="#faq">FAQs</a>
       </nav>
-      <a class="btn" href="#get-access">Get the Blueprint <span class="arrow">↗</span></a>
+      <a class="btn" href="#get-access">Get Access <span class="arrow">↗</span></a>
     </div>
   </header>
 
@@ -212,8 +309,13 @@
             <a class="btn" href="#get-access">Get Instant Access <span class="arrow">→</span></a>
             <a class="btn ghost" href="#inside">Explore the Blueprint</a>
           </div>
-          <div class="reassure"><span>Beginner-friendly guidance</span><span>Practical prompts and worksheets</span><span>Built around real customer problems</span></div>
+          <div class="reassure">
+            <span>Beginner-friendly guidance</span>
+            <span>Practical prompts and worksheets</span>
+            <span>Built around real customer problems</span>
+          </div>
         </div>
+
         <div class="visual" aria-label="AI Income Blueprint book cover illustration">
           <div class="orbit"></div>
           <div class="book-wrap">
@@ -225,11 +327,14 @@
               <div class="book-author">BY JESSE ISA<br>LEARN · CREATE · LAUNCH · IMPROVE</div>
             </div>
           </div>
-          <div class="float-card fc-one"><b><span class="mini-icon">✦</span>Think beyond prompts</b><small>Find problems worth solving</small></div>
-          <div class="float-card fc-two"><b><span class="mini-icon">↗</span>Build with direction</b><small>One offer. One clear next step.</small></div>
-          <span class="float-word fw-one">Create with AI</span>
-          <span class="float-word fw-two">Ideas into offers</span>
-          <span class="float-word fw-three">Build · Test · Improve</span>
+          <div class="float-card fc-one">
+            <b><span class="mini-icon">✦</span>Think beyond prompts</b>
+            <small>Find problems worth solving</small>
+          </div>
+          <div class="float-card fc-two">
+            <b><span class="mini-icon">↗</span>Build with direction</b>
+            <small>One offer. One clear next step.</small>
+          </div>
         </div>
       </div>
     </section>
@@ -251,9 +356,21 @@
           <p>People do not pay simply because something was made with AI. They pay for useful outcomes: clearer content, better organised work, helpful resources and solutions to problems they already have.</p>
         </div>
         <div class="three">
-          <article class="feature"><div class="feature-num">01 / CREATE</div><h3>Build useful digital products</h3><p>Explore ebooks, templates, workbooks and downloadable resources designed around a real audience and a specific need.</p></article>
-          <article class="feature"><div class="feature-num">02 / DELIVER</div><h3>Offer practical services</h3><p>Use AI to support writing, research, design, content and admin services — while applying your own judgement and quality control.</p></article>
-          <article class="feature"><div class="feature-num">03 / REACH</div><h3>Grow an audience and sell</h3><p>Learn how useful content, trust, outreach and simple sales systems can help the right people discover your offer.</p></article>
+          <article class="feature">
+            <div class="feature-num">01 / CREATE</div>
+            <h3>Build useful digital products</h3>
+            <p>Explore ebooks, templates, workbooks and downloadable resources designed around a real audience and a specific need.</p>
+          </article>
+          <article class="feature">
+            <div class="feature-num">02 / DELIVER</div>
+            <h3>Offer practical services</h3>
+            <p>Use AI to support writing, research, design, content and admin services — while applying your own judgement and quality control.</p>
+          </article>
+          <article class="feature">
+            <div class="feature-num">03 / REACH</div>
+            <h3>Grow an audience and sell</h3>
+            <p>Learn how useful content, trust, outreach and simple sales systems can help the right people discover your offer.</p>
+          </article>
         </div>
       </div>
     </section>
@@ -262,7 +379,11 @@
       <div class="wrap">
         <div class="statement">
           <div class="statement-grid">
-            <div><div class="eyebrow">The core principle</div><h2>Don't sell AI because it's popular. Solve a problem people recognise.</h2><p>The Blueprint helps you focus on a customer, a need and a useful result — then use AI as one of the tools that helps you deliver.</p></div>
+            <div>
+              <div class="eyebrow">The core principle</div>
+              <h2>Don't sell AI because it's popular. Solve a problem people recognise.</h2>
+              <p>The Blueprint helps you focus on a customer, a need and a useful result — then use AI as one of the tools that helps you deliver.</p>
+            </div>
             <div class="bullets">
               <div class="bullet"><i>✓</i><span>Identify a specific audience and customer problem</span></div>
               <div class="bullet"><i>✓</i><span>Choose an income model that fits your skills</span></div>
@@ -314,10 +435,26 @@
           <p>You are not expected to launch every idea at once. The focus is to choose one direction, create something useful and learn from the response.</p>
         </div>
         <div class="method">
-          <article class="method-card"><strong>01</strong><h3>Find a problem</h3><p>Understand a specific audience and confirm that the problem matters to them.</p></article>
-          <article class="method-card"><strong>02</strong><h3>Shape an offer</h3><p>Define the outcome, deliverables and value of one product or service.</p></article>
-          <article class="method-card"><strong>03</strong><h3>Put it to market</h3><p>Prepare a sample and a clear message to reach potential customers.</p></article>
-          <article class="method-card"><strong>04</strong><h3>Learn and improve</h3><p>Use conversations, feedback, enquiries and costs to guide your next move.</p></article>
+          <article class="method-card">
+            <strong>01</strong>
+            <h3>Find a problem</h3>
+            <p>Understand a specific audience and confirm that the problem matters to them.</p>
+          </article>
+          <article class="method-card">
+            <strong>02</strong>
+            <h3>Shape an offer</h3>
+            <p>Define the outcome, deliverables and value of one product or service.</p>
+          </article>
+          <article class="method-card">
+            <strong>03</strong>
+            <h3>Put it to market</h3>
+            <p>Prepare a sample and a clear message to reach potential customers.</p>
+          </article>
+          <article class="method-card">
+            <strong>04</strong>
+            <h3>Learn and improve</h3>
+            <p>Use conversations, feedback, enquiries and costs to guide your next move.</p>
+          </article>
         </div>
       </div>
     </section>
@@ -330,10 +467,22 @@
           <p>This guide is for people who want a realistic, structured introduction to AI-assisted opportunities — and are willing to learn, practise and improve.</p>
         </div>
         <div class="audience-cards">
-          <article class="audience-card"><h3>Beginners</h3><p>Understand the landscape and choose a practical starting point.</p></article>
-          <article class="audience-card"><h3>Creators</h3><p>Develop useful products and content with a clearer workflow.</p></article>
-          <article class="audience-card"><h3>Freelancers</h3><p>Shape a service offer and use AI to support quality delivery.</p></article>
-          <article class="audience-card"><h3>Small business owners</h3><p>Explore ways to improve everyday work and customer value.</p></article>
+          <article class="audience-card">
+            <h3>Beginners</h3>
+            <p>Understand the landscape and choose a practical starting point.</p>
+          </article>
+          <article class="audience-card">
+            <h3>Creators</h3>
+            <p>Develop useful products and content with a clearer workflow.</p>
+          </article>
+          <article class="audience-card">
+            <h3>Freelancers</h3>
+            <p>Shape a service offer and use AI to support quality delivery.</p>
+          </article>
+          <article class="audience-card">
+            <h3>Small business owners</h3>
+            <p>Explore ways to improve everyday work and customer value.</p>
+          </article>
         </div>
       </div>
     </section>
@@ -352,30 +501,64 @@
 
     <section id="faq">
       <div class="wrap">
-        <div class="section-head"><div class="eyebrow">Good to know</div><h2>Frequently asked questions</h2><p>A few details to help you decide whether this guide is right for you.</p></div>
+        <div class="section-head">
+          <div class="eyebrow">Good to know</div>
+          <h2>Frequently asked questions</h2>
+          <p>A few details to help you decide whether this guide is right for you.</p>
+        </div>
         <div class="faq">
-          <details><summary>Is this suitable for complete beginners?</summary><p>Yes. It introduces the main concepts and gives you a structured way to choose an opportunity, create an offer and take practical first steps. You do not need to be an AI expert.</p></details>
-          <details><summary>Do I need expensive AI tools?</summary><p>No. You can begin learning with free or low-cost tools. Features and usage limits change, so check current provider terms before relying on a particular tool.</p></details>
-          <details><summary>What will I actually work on?</summary><p>You will work towards a clear customer and problem statement, one product or service offer, a sample or small portfolio piece, a clear sales message, a delivery process and a 30-day testing plan.</p></details>
-          <details><summary>Does the Blueprint guarantee that I will make money?</summary><p>No. It is an educational workbook, not a promise of instant income. Results depend on customer demand, your offer, execution, quality, competition and your ability to reach customers.</p></details>
-          <details><summary>How will I receive the book?</summary><p>The digital PDF is delivered through the checkout platform after successful payment. Please use the email address you can access at checkout.</p></details>
-          <details><summary>What if I am outside Nigeria?</summary><p>Checkout currency and available payment methods depend on your location and Selar's supported payment options. The checkout page will show the options available for your purchase.</p></details>
+          <details>
+            <summary>Is this suitable for complete beginners?</summary>
+            <p>Yes. It introduces the main concepts and gives you a structured way to choose an opportunity, create an offer and take practical first steps. You do not need to be an AI expert.</p>
+          </details>
+          <details>
+            <summary>Do I need expensive AI tools?</summary>
+            <p>No. You can begin learning with free or low-cost tools. Features and usage limits change, so check current provider terms before relying on a particular tool.</p>
+          </details>
+          <details>
+            <summary>What will I actually work on?</summary>
+            <p>You will work towards a clear customer and problem statement, one product or service offer, a sample or small portfolio piece, a clear sales message, a delivery process and a 30-day testing plan.</p>
+          </details>
+          <details>
+            <summary>Does the Blueprint guarantee that I will make money?</summary>
+            <p>No. It is an educational workbook, not a promise of instant income. Results depend on customer demand, your offer, execution, quality, competition and your ability to reach customers.</p>
+          </details>
+          <details>
+            <summary>How will I receive the book?</summary>
+            <p>The digital PDF is delivered through the checkout platform after successful payment. Please use the email address you can access at checkout.</p>
+          </details>
+          <details>
+            <summary>What if I am outside Nigeria?</summary>
+            <p>Checkout currency and available payment methods depend on your location and Selar's supported payment options. The checkout page will show the options available for your purchase.</p>
+          </details>
         </div>
       </div>
     </section>
   </main>
 
-  <div class="mobilebar"><a class="btn" href="https://selar.com/765ny53i0f">Get Instant Access <span class="arrow">→</span></a></div>
+  <div class="mobilebar">
+    <a class="btn" href="https://selar.com/765ny53i0f">Get Instant Access <span class="arrow">→</span></a>
+  </div>
 
-  <footer><div class="wrap footer">
-    <div><strong>AI INCOME BLUEPRINT</strong><br>Created by Jesse Isa<br>Learn. Create. Launch. Improve.</div>
-    <div>© 2026 AI Income Blueprint. All rights reserved.</div>
-  </div></footer>
+  <footer>
+    <div class="wrap footer">
+      <div>
+        <strong>AI INCOME BLUEPRINT</strong><br>
+        Created by Jesse Isa<br>
+        Learn. Create. Launch. Improve.
+      </div>
+      <div>© 2026 AI Income Blueprint. All rights reserved.</div>
+    </div>
+  </footer>
 
   <script>
     const CHECKOUT_URL = "https://selar.com/765ny53i0f";
+
     document.querySelectorAll('a[href="#get-access"], #checkout-button, .mobilebar a').forEach(function(link){
-      if (link.id === 'checkout-button' || link.closest('.mobilebar')) link.href = CHECKOUT_URL;
+      if (link.id === 'checkout-button' || link.closest('.mobilebar')) {
+        link.href = CHECKOUT_URL;
+      }
+
       link.addEventListener('click', function(){
         if (typeof window.fbq === 'function') {
           window.fbq('track', 'InitiateCheckout', {
